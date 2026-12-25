@@ -2,54 +2,58 @@
 
 # Stambh Labs
 
-### Building thoughtful software for real-world problems.
+### Engineering reliable digital products.
 
-We are **Stambh Labs** — a software company focused on designing and building practical digital products and technology solutions.
+**Technology that moves your business forward.**
 
-[🌐 Website](https://stambhlabsio.web.app/) · [💻 GitHub](https://github.com/stambhlabs)
+From websites and mobile apps to AI-powered workflows and connected ERP systems, we turn business challenges into digital possibilities.
+
+[🌐 Website](https://stambhlabsio.web.app/) · [✉️ Email](mailto:stambhlabs@gmail.com) · [💻 GitHub](https://github.com/stambhlabs)
 
 </div>
 
 ---
 
-## What we do
+## What we build
 
-We work with teams to turn ideas and operational needs into useful software. Our work spans:
+We create business-focused digital solutions, from first idea through delivery and ongoing improvement.
 
-- **Custom software** — applications and digital workflows shaped around business needs.
-- **Web experiences** — websites, platforms and browser-based applications.
-- **Business systems** — software that helps teams manage processes and information.
-- **Automation and AI** — opportunities to reduce repetitive work and make systems more useful.
-- **Cloud and integrations** — connecting services and building dependable digital foundations.
-
-The right tools and architecture depend on the problem. We choose technologies to fit the product, its users and its operating context.
+| Capability | What it helps deliver |
+| --- | --- |
+| **Website development** | Business websites, e-commerce experiences and web applications. |
+| **Mobile app development** | Android and iOS applications, cross-platform experiences and user-focused interfaces. |
+| **AI & intelligent automation** | AI integrations, chatbots and workflow automation that reduce repetitive work. |
+| **ERP & business systems** | Connected inventory, sales, billing, finance and operational workflows. |
+| **Custom software** | Purpose-built platforms, SaaS products, dashboards and API integrations. |
+| **Cloud & modernization** | Cloud solutions, system integrations and modernization of existing software. |
 
 ## How we work
 
-1. **Understand** — clarify the problem, users and desired outcome.
-2. **Design** — shape the experience, scope and technical approach.
-3. **Build** — develop in focused, reviewable increments.
-4. **Improve** — test, learn and refine with maintainability in mind.
+We keep the process clear and centered on business outcomes:
+
+1. **Discover** — understand the people, processes, challenges and desired outcomes.
+2. **Design** — shape the user experience, technical approach and product roadmap.
+3. **Develop** — build, refine and test for performance, usability and reliability.
+4. **Deliver & evolve** — support launch and plan the next improvements.
 
 ## Explore our work
 
-This GitHub profile is where we share selected projects, reusable tools, examples and engineering notes as they become ready for public release.
+This GitHub profile is where we share selected projects, reusable tools, examples and engineering notes as they are ready for public release.
 
-Some client and internal work may remain private. Public repositories are shared with the context and documentation needed to understand and use them.
+Some client and internal work may remain private. Each public repository should include the context, setup instructions, usage guidance and license information needed to understand it.
 
 ## Work with us
 
-Have a product idea, a workflow to improve, or a software challenge to solve?
+Have an idea, a challenge or a project in mind? Tell us what you're looking to build.
 
-**Start a conversation through our website:**
-
-[stambhlabsio.web.app](https://stambhlabsio.web.app/)
+- **Website:** [stambhlabsio.web.app](https://stambhlabsio.web.app/)
+- **Email:** [stambhlabs@gmail.com](mailto:stambhlabs@gmail.com)
 
 ---
 
 <div align="center">
 
-**Stambh Labs** · Software built with purpose.
+**Stambh Labs** · Building the digital tools businesses need to move forward.
 
 <sub>© Stambh Labs. See individual repositories for their respective licenses and usage terms.</sub>
 
